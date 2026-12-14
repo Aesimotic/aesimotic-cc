@@ -82,4 +82,4 @@ The `energy-drinks`, `deliciouso`, `utopia-travel` and `bendigo-tours` folders a
 
 ## Licence
 
-The code is released under the [MIT License](LICENSE). The written content, logo, PDF documents and project images are © Anakin Carroll, all rights reserved.
+The code is released under the [MIT License](LICENSE). The written content, logo, PDF documents and project images are © Anakin Carroll, all rights reserved. [NOTICE.md](NOTICE.md) sets out exactly what the licence covers.
