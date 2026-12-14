@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset = "UTF-8">
+	<title>
+	Deliciouso Coffee | Feedback
+	</title>
+	<link rel="stylesheet" type="text/css" href="styles.css">
+	<link rel="icon" type="image/png" href="images/coffeefavicon.png">
+</head>
+<body class="fb">
+	<header class="mainheader">
+		<img src="images/coffeelogo.png" width="400">
+		<h1 class="fb">Feedback</h1>
+	</header>
+	<nav>
+		<hr>
+		<h2>
+			<a href="Main.html" class="whttxt">Home</a> |
+			<a href="Menu.html" class="whttxt">Menu</a> |
+			<a href="Contact.html" class="whttxt">Contact Us</a> |
+			<a href="Feedback.html" class="whttxt">Feedback</a>
+		</h2>
+		<hr>
+	</nav>
+	<h2>Feedback Form</h2>
+	<form method="post" action="mailto:anakin.carroll@aesimotic.cc">
+		First Name:<br>
+		<input type="text" name="firstname" size="30">
+		<br>
+		Last Name<br>
+		<input type="text" name="lastname" size="30">	
+		<br>
+		<p>Did you enjoy your time at Deliciouso Coffee?</p>
+			<p>
+				<input type="radio" name="rating" value="yes"/> Yes, I enjoyed my time <br>
+				<input type="radio" name="rating" value="no"/> No, I did not enjoy my time <br>
+				<input type="radio" name="rating" value="indifferent"/> Indifferent <br>
+			</p>
+		<br>
+		<p>What did you have today?</p>
+			<p>
+				<input type="checkbox" name="drink" value="drink" /> Hot Drink <br>
+				<input type="checkbox" name="drink" value="drink" /> Iced Drink <br>
+				<input type="checkbox" name="food" value="food" /> Toasted Food <br>
+				<input type="checkbox" name="food" value="food" /> Fresh Food <br>
+			</p>
+		<br>
+		<p>What was your favourite? / What was your complaint about? </p>
+			<p>
+				<select>
+					<option value="drink"> My coffee / drink </option>
+					<option value="food"> My food </option>
+					<option value="place"> The Cafe </option>
+				</select>
+			</p>
+		<fieldset>
+			<p>My Comments</p>
+			<textarea name="comments" rows="5" col="30">
+			</textarea>
+		</fieldset>
+		<input type="submit" name="submit" value="Send Your Feedback" onclick="alert('Thanks for your feedback')"/>
+	</form>
+	<footer class="flexdisp">
+		<div class="flexcol">
+			<img src="images/coffeelogo.png" width="200">
+		</div>
+		<div class="flexcol">
+			<h3>Deliciouso Coffee</h3>
+				<p>
+					42 Crema Lane, Brewston VIC<br>
+					(03) 5550 1234
+				</p>
+		</div>
+		<div class="flexcol">
+			<h3>Store Hours</h3>
+				<p>
+					Monday - Friday:<br>
+					7 AM - 3 PM<br>
+					Saturday - Sunday<br>
+					8 AM - 2 PM
+				</p>
+		</div>		
+	</footer>
+</body>
+</html>

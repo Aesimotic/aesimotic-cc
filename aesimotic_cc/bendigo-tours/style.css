@@ -1,0 +1,163 @@
+@charset "UTF-8";
+/* Body */
+body {
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	color: #1B2A4A;
+	background-color: #4A5D4E;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	font-style: normal;
+	font-weight: 200;
+}
+/* Headings */
+h2 {
+	color: #FFF;
+	background-color: #E5A93B;
+	margin: 20px 0 0 0;
+	padding: 5px 5px 5px 10px;
+	font-size: 150%;
+	text-align: center;
+}
+h2.tight {
+	margin-top: 0;
+}
+h3 {
+	color: #E5A93B;
+	font-size: 140%;
+}
+h4 {
+	color: #E5A93B;
+	font-size: 120%;
+}
+h5 {
+	color: #FFF;
+	font-size: 150%;
+	margin: 10px;
+}
+/* Links */
+a:link {
+	color: #008CFF;
+	font-style: oblique;
+	text-decoration: none;
+}
+a:hover {
+	color: #B33925;
+	text-decoration: underline;
+}
+a:active {
+	color: #4A3525;
+}
+a:visited {
+    color: #4A3525;
+}
+/* Container */
+.container {
+	width: 100%;
+	max-width: 1200px;
+	margin-left: auto;
+	margin-right: auto;
+	height: auto;
+	background-color: #FFFFFF;
+}
+section {
+	padding: 10px 20px;
+}
+section.tight {
+	margin: 0;
+	padding: 0 20px;
+}
+.about {
+	margin: 0 20px;
+  	height: 80vh;
+	background-image: url("images/mirrored.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 0;
+}
+.blur {
+	padding: 2rem;
+	border-radius: 16px;
+	color: #fff;
+	max-width: 800px;
+	text-align: center;
+	background-color: rgba(255, 255, 255, 0.15); 
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+/* Header */
+header {
+	margin: 0;
+	padding: 0;
+	gap: 0;
+}
+header img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+/* Footer */
+footer {
+	background-color: #E5A93B;
+	color: #FFF;
+	padding: 20px;
+}
+footer ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	padding: 0;
+	margin: 0;
+	gap: 15px;
+}
+/* Navigation */
+nav{
+	background-color: #E5A93B
+}
+nav ul {
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 15px;
+}
+nav a {
+	display: block;
+	padding: 5px 15px;
+}
+/* Flex Disp */
+.explore {
+	padding: 20px;
+	background-color: #4A5D4E;
+	color: #FFF;
+}
+.flexdisp {
+	display: flex;
+	flex-direction: row;
+	gap: 15px;
+	text-align: center;
+}
+.flexcol {flex: 1}
+@media (max-width:768px) {
+	.flexdisp {
+		flex-direction: column;
+	}
+}
+.flexcol ul {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 0;
+}

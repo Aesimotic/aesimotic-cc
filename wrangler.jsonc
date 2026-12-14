@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "aesimotic-portfolio",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./aesimotic_cc",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "aesimotic.cc", "custom_domain": true },
+    { "pattern": "www.aesimotic.cc", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset = "UTF-8">
+	<title>	Energy Drinks Tier List | Feedback </title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<script src="layout.js" defer></script>
+</head>
+<body>
+<special-navbar></special-navbar>
+<div class="page-container">
+<h1>Feedback Form</h1>
+<p>We’d love to hear your thoughts about our Energy Drinks Tier List and your favourite flavours.</p>
+  </header>
+	<form method="post" action="mailto:anakin.carroll@aesimotic.cc">
+		<p> Your Name* </p>
+		<input type="text" name="name" size="60" placeholder="John Doe" required>
+		<br>
+		<p> Your Favourite Energy Drink* </p>
+			<p>
+				<select>
+					<option value="bluev"> Blue V </option>
+					<option value="white-monster"> White Monster (Zero Ultra) </option>
+					<option value="redbull"> Red Bull Original </option>
+					<option value="mango-loco"> Monster Mango Loco </option>
+					<option value="mother-original"> Mother Original </option>
+					<option value="other"> Other </option>
+				</select>
+			</p>
+		<p> If Other, What Drink? </p>
+		<input type="text" name="drink" size="30" placeholder="e.g. V Original, Mother Kicked Apple">
+		<br>
+		<p>How Satisfied Are You With Our Tier List?*</p>
+			<p>
+				<input type="radio" name="satisfaction" value="very-satisfied"> Very Satisfied <br>
+				<input type="radio" name="satisfaction" value="satisfied"> Satisfied <br>
+				<input type="radio" name="satisfaction" value="neutral"> Neutral <br>
+				<input type="radio" name="satisfaction" value="unsatisfied"> Unsatisfied <br>
+			</p>
+		<p> Which Features Did you Find Helpful?* </p>
+			<p>
+				<input type="checkbox" name="features" value="tier-list"> Tier List Table <br>
+				<input type="checkbox" name="features" value="featured-list"> Featured Drinks List <br>
+				<input type="checkbox" name="features" value="facts"> Fun Facts Section <br>
+			</p>
+		<br>
+		<fieldset>
+			<p> Additional Comments </p>
+			<textarea name="comments" rows="5" col="40" placeholder="Tell us what you think..."></textarea>
+		</fieldset>
+		<br>
+		<input type="submit" name="submit" value="Submit Feedback" onclick="alert('Thanks for your feedback')"/>
+	</form>
+	<br>
+</div>
+<special-footer></special-footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* styles.css */
+body {
+	background-color: white; 
+	text-align:center;
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+h2 {
+	color: #996633;
+}
+/* This section is specific for Q3 additions from assessment 2*/
+h1.fb {
+	color: #FFFFFF;
+}
+h1 {
+	text-align: center;
+}
+ul {
+	color: #000000;
+	font-size: 80%;
+	font-family: "Times New Roman", Times, serif;
+	list-style-type: square;
+}
+p {
+/*	color: #000000; */
+	font-family: helvetica;
+	text-align: /* left */ center;
+}
+body.fb {
+	background-color: #FFFFCC;
+}
+/* Some additions as comments as it'd otherwise ruin the website */
+/* End of Q3 additions */
+nav {background-color:#996633}
+footer {
+	background-color: #996633;
+	color: white;
+	justify-content: center;
+	align-items:center;
+}
+.flexdisp {
+	display: flex;
+	flex-direction: row;
+	gap: 15px;
+	text-align: center;
+}
+.flexcol {flex: 1}
+.mainheader {
+	background-image: url('images/coffee.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 400px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: white;
+}
+@media (max-width:768px) {
+	.flexdisp {
+		flex-direction: column;
+	}
+}
+.img {
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+.bkg {
+	background-color:#996633;
+	color: white;
+}
+.brwntxt {color:#A2672F}
+.whttxt {color:white}
+.bigtxt {font-size:300%}
+.table {
+	background-color: white; 
+	color: #A2672F; 
+	margin-left: auto; 
+	margin-right: auto;
+	text-align: left;
+}
+.list {
+	text-align:left;
+	list-style-position: inside;
+}
