@@ -10,5 +10,6 @@
   "routes": [
     { "pattern": "aesimotic.cc", "custom_domain": true },
     { "pattern": "www.aesimotic.cc", "custom_domain": true }
-  ]
+  ],
+  "previews": {}
 }
