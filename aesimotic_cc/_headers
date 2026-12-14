@@ -1,8 +1,17 @@
+# Response headers Cloudflare adds to the site.
+# Docs: https://developers.cloudflare.com/workers/static-assets/headers/
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Content-Security-Policy for the portfolio homepage only. The coursework sites
+# (energy-drinks, deliciouso, utopia-travel, bendigo-tours) are left as they were built.
+# 'unsafe-inline' and the cloudflareinsights hosts are there for scripts Cloudflare adds itself.
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
 
 /assets/*
   Cache-Control: public, max-age=86400

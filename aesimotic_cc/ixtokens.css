@@ -1,0 +1,132 @@
+/*
+ * Design tokens for aesimotic.cc.
+ * Every colour, size and space used by ixstyling.css is defined here and nowhere else.
+ * Change a value here and the whole site follows.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Colour: surfaces */
+  --color-bg: #232325;
+  --color-bg-deep: #19191b;
+  --color-surface: #2e2e31;
+  --color-surface-raised: #3a3a3e;
+  --color-paper: #fff;
+  --color-border: #47474c;
+  --color-header-bg: rgb(25 25 27 / 94%);
+  --color-grid-line: rgb(255 255 255 / 4%);
+
+  /* Colour: text */
+  --color-text: #f2f2f2;
+  --color-text-muted: #c4c4c8;
+  --color-link: #7fd3ff;
+
+  /* Colour: brand */
+  --color-primary: #ff751f;
+  --color-primary-hover: #ff9a57;
+  --color-on-primary: #1a1a1a;
+  --color-primary-soft: rgb(255 117 31 / 14%);
+  --color-primary-line: rgb(255 117 31 / 60%);
+  --color-focus: #ffb27d;
+  --color-available: #7ee787;
+
+  /* Colour: terminal and ticket mock-ups */
+  --color-term-bg: #0d0d0f;
+  --color-term-text: #d4d4d4;
+  --color-term-prompt: #e5c07b;
+  --color-term-ok: #7ee787;
+  --color-term-error: #ff7b72;
+
+  /* Typography: families */
+  --font-body:
+    system-ui, -apple-system, "Segoe UI", roboto, "Helvetica Neue", arial,
+    "Noto Sans", sans-serif;
+  --font-mono:
+    ui-monospace, "Cascadia Code", "SFMono-Regular", consolas,
+    "Liberation Mono", monospace;
+
+  /* Typography: sizes */
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-md: 0.97rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+  --text-tagline: clamp(1.15rem, 1rem + 0.6vw, 1.45rem);
+  --text-hero: clamp(2.6rem, 1.7rem + 4vw, 4.5rem);
+  --text-code: 0.9em;
+
+  /* Typography: weight and line height */
+  --weight-normal: 400;
+  --weight-medium: 600;
+  --weight-bold: 700;
+  --leading-tight: 1.2;
+  --leading-snug: 1.45;
+  --leading-normal: 1.65;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-section: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+
+  /* Layout */
+  --container-max: 70rem;
+  --measure: 68ch;
+  --header-offset: 5rem;
+  --size-tap-target: 2.75rem;
+  --size-logo: 2.75rem;
+  --size-dot: 0.6rem;
+  --grid-cell: 2.5rem;
+
+  /* Borders and radii */
+  --border-width: 1px;
+  --border-strong: 2px;
+  --border-accent: 3px;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 10px rgb(0 0 0 / 25%);
+  --shadow-card-hover: 0 10px 26px rgb(0 0 0 / 40%);
+
+  /* Focus ring */
+  --focus-ring: 3px solid var(--color-focus);
+  --focus-ring-offset: 3px;
+
+  /* Motion */
+  --duration-fast: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Printing: swap to dark text on white so the page is readable on paper. */
+@media print {
+  :root {
+    color-scheme: light;
+
+    --color-bg: #fff;
+    --color-bg-deep: #fff;
+    --color-surface: #fff;
+    --color-surface-raised: #f1f1f1;
+    --color-border: #bbb;
+    --color-text: #111;
+    --color-text-muted: #444;
+    --color-link: #0b4f8a;
+    --color-primary: #b34700;
+    --color-primary-soft: transparent;
+    --color-primary-line: #b34700;
+    --shadow-card: none;
+    --shadow-card-hover: none;
+    --space-section: 2rem;
+  }
+}

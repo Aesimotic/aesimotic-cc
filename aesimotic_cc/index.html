@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anakin Carroll | IT Support &amp; Web Portfolio</title>
-<meta name="description" content="Portfolio of Anakin Carroll, ICT30120 Certificate III in Information Technology graduate in Bendigo, Victoria. IT support, networking, documentation and web development projects.">
+<meta name="description" content="Portfolio of Anakin Carroll, Certificate III in Information Technology graduate in Bendigo, Victoria. IT support, networking, security and web projects.">
 <meta name="author" content="Anakin Carroll">
-<meta name="theme-color" content="#1E1E1E">
+<meta name="theme-color" content="#19191B">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://aesimotic.cc/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aesimotic CC">
 <meta property="og:title" content="Anakin Carroll | IT Support &amp; Web Portfolio">
-<meta property="og:description" content="Certificate III in IT graduate in Bendigo. Networking, IT support documentation, web and programming projects.">
+<meta property="og:description" content="Certificate III in IT graduate in Bendigo. Help desk, networking, security, documentation, web and programming projects.">
 <meta property="og:url" content="https://aesimotic.cc/">
 <meta property="og:image" content="https://aesimotic.cc/iximages/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +23,9 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="iximages/favicon-32.png">
 <link rel="apple-touch-icon" href="iximages/apple-touch-icon.png">
+<link rel="stylesheet" href="ixtokens.css">
 <link rel="stylesheet" href="ixstyling.css">
+<script src="ixscript.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,204 +35,446 @@
   "email": "mailto:anakin.carroll@aesimotic.cc",
   "sameAs": ["https://www.linkedin.com/in/anakincarroll", "https://github.com/Aesimotic"],
   "address": {"@type": "PostalAddress", "addressLocality": "Bendigo", "addressRegion": "VIC", "addressCountry": "AU"},
-  "knowsAbout": ["IT support", "Networking", "Technical documentation", "HTML", "CSS", "JavaScript", "Python"]
+  "alumniOf": {"@type": "EducationalOrganization", "name": "Bendigo TAFE"},
+  "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "ICT30120 Certificate III in Information Technology", "credentialCategory": "Certificate III"},
+  "knowsAbout": ["IT support", "Help desk", "Networking", "Information security", "Technical documentation", "HTML", "CSS", "JavaScript", "Python", "Microsoft Access"]
 }
 </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar" aria-label="Main">
-  <div class="wrap">
-    <a class="navlogo" href="./"><img src="iximages/logo-white.png" width="80" height="48" alt="Aesimotic CC home"></a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
 
-<header class="hero">
-  <div class="hero-text">
-    <h1>Anakin Carroll</h1>
-    <p class="tagline">IT Support, Networking &amp; Web Development</p>
-    <p class="subtagline">ICT30120 Certificate III in Information Technology &middot; Bendigo, Victoria</p>
-    <p><a class="btn" href="#projects">View my projects</a> <a class="btn btn-alt" href="#contact">Get in touch</a></p>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./"><img src="iximages/logo-white.png" width="80" height="48" alt="Aesimotic CC home"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
 <main id="main">
-<section class="about" id="about">
-  <div class="wrap">
-    <h2>About</h2>
-    <p>
-      I'm a Certificate III in Information Technology graduate based in Bendigo, looking for an entry-level IT support or web role. My course covered networking, end-user documentation and training, databases, programming and web design, and the projects below are the work I'm proudest of.
-    </p>
-    <p>
-      Outside of work I'm into all things tech, music and gaming, and I'm always keen to learn something new.
-    </p>
+
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to IT support and web roles</p>
+      <h1 id="hero-heading">Anakin Carroll</h1>
+      <p class="tagline">IT support, networking and web development</p>
+      <p class="hero-lead">
+        Certificate III in Information Technology graduate based in Bendigo, Victoria. I solve technical problems, explain them in plain English and write documentation people can follow, backed by experience leading teams of up to 20 in fast-paced customer service.
+      </p>
+      <p class="actions">
+        <a class="btn" href="#projects">View my projects</a>
+        <a class="btn btn-alt" href="mailto:anakin.carroll@aesimotic.cc">Email me</a>
+      </p>
+    </div>
+    <div class="glance">
+      <h2 class="glance-title">At a glance</h2>
+      <dl>
+        <div>
+          <dt>Qualification</dt>
+          <dd>ICT30120 Certificate III in Information Technology, Bendigo TAFE, completed 2026</dd>
+        </div>
+        <div>
+          <dt>Looking for</dt>
+          <dd>Entry-level IT support, help desk or web roles</dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>Bendigo, Victoria</dd>
+        </div>
+        <div>
+          <dt>Also</dt>
+          <dd>Full Victorian driver's licence</dd>
+        </div>
+      </dl>
+    </div>
   </div>
 </section>
 
-<section class="projects" id="projects">
+<section class="section" id="about" aria-labelledby="about-heading">
   <div class="wrap">
-    <h2>Projects</h2>
-    <p class="section-intro">Selected work from my Certificate III in Information Technology.</p>
+    <h2 id="about-heading">About</h2>
+    <div class="about-grid">
+      <div class="prose">
+        <p>
+          I finished my Certificate III in Information Technology at Bendigo TAFE in 2026 and I'm looking for an entry-level IT support, help desk or web role. The course covered networking, security and privacy, client support, databases, programming and web design, and the projects below are the work I'm proudest of.
+        </p>
+        <p>
+          My background is in hospitality and retail, including time as a McDonald's shift manager leading teams of up to 20. I also volunteer on the audio-visual team at Connect Church Bendigo, running live visuals, lighting and video, and training new volunteers.
+        </p>
+        <p>
+          Outside of work I'm into all things tech, music and gaming, and I'm always keen to learn something new.
+        </p>
+      </div>
+      <ul class="strengths">
+        <li>
+          <h3>Plain-English support</h3>
+          <p>I log, prioritise and resolve problems, then explain the fix in language the client can follow.</p>
+        </li>
+        <li>
+          <h3>Documentation that gets used</h3>
+          <p>User manuals, administrator manuals, quick reference cards and test plans written for non-technical readers.</p>
+        </li>
+        <li>
+          <h3>Steady under pressure</h3>
+          <p>Shift manager for teams of up to 20, and a trainer of new staff and volunteers.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <h3 class="subhead">IT Support, Networking &amp; Documentation</h3>
+<section class="section" id="projects" aria-labelledby="projects-heading">
+  <div class="wrap">
+    <h2 id="projects-heading">Projects</h2>
+    <p class="section-intro">Selected work from my Certificate III in Information Technology. Clients and employers named in these projects are simulated scenarios set by the course.</p>
+
+    <h3 class="subhead">IT support, networking and security</h3>
     <div class="cards">
-      <article class="card">
-        <a class="card-media contain" href="assets/soho-network-topology.png"><img src="assets/soho-network-topology.png" width="902" height="611" loading="lazy" alt="Cisco Packet Tracer topology showing a router, core switch, office PCs and printer, staff phones, guest devices and an ISP connection"></a>
-        <div class="cardbody">
-          <h4>SOHO Network Design <span class="unit">ICTSAS310</span></h4>
-          <p>
-            A small office/home office network for a fictional business, designed and tested in Cisco Packet Tracer. Wired office devices, staff phones and guest devices are kept in separate groups behind a single gateway router and ISP modem.
-          </p>
-          <p>
-            I also wrote a plain-English User Manual, Administrator Manual and Troubleshooting Guide to go with it.
-          </p>
-          <ul class="tags"><li>Cisco Packet Tracer</li><li>Network topology</li><li>Technical writing</li></ul>
-          <p class="links"><a href="assets/soho-network-manuals.pdf">Design plan &amp; manuals <span class="filesize">(PDF, 0.9 MB)</span> &rarr;</a></p>
+
+      <article class="card project">
+        <div class="card-media contain">
+          <img src="assets/soho-network-topology.png" width="902" height="611" alt="Cisco Packet Tracer topology with a gateway router, core switch, office PCs and printer, staff phones, guest devices and an ISP connection, grouped into colour-coded zones">
         </div>
-      </article>
-      <article class="card">
-        <a class="card-media" href="assets/tinkercad-user-guide.pdf" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/user-guides.jpg" width="800" height="500" loading="lazy" alt="First pages of the Tinkercad user guide and the Microsoft Access quick reference card"></a>
-        <div class="cardbody">
-          <h4>End-User Guides &amp; Training <span class="unit">ICTSAS305</span> <span class="unit">ICTICT311</span></h4>
+        <div class="card-body">
+          <p class="unit">ICTSAS310</p>
+          <h4>SOHO Network Design and Hardening</h4>
           <p>
-            An illustrated 10-page Tinkercad user guide on grouping shapes (Union, Bundle and Ungroup), written for a school client, and a two-page Microsoft Access quick reference card for a travel database. Both are written for non-technical users.
+            A four-zone small-office network built and tested in Cisco Packet Tracer. Office PCs and a shared printer, staff phones and guest devices are separated behind one gateway router and firewall, with port security on the managed switch, WPA2 staff Wi-Fi with MAC filtering and an isolated guest network.
           </p>
-          <ul class="tags"><li>User documentation</li><li>Microsoft Access</li><li>Training</li></ul>
+          <p>
+            Verified with <code>ipconfig</code> and <code>ping</code>, then documented in plain-English user, administrator and troubleshooting manuals.
+          </p>
+          <ul class="tags"><li>Cisco Packet Tracer</li><li>Switch port security</li><li>Wi-Fi security</li><li>Technical writing</li></ul>
           <p class="links">
-            <a href="assets/tinkercad-user-guide.pdf">Tinkercad user guide <span class="filesize">(PDF, 2.1 MB)</span> &rarr;</a><br>
-            <a href="assets/access-quick-reference-card.pdf">Access quick reference card <span class="filesize">(PDF, 0.5 MB)</span> &rarr;</a>
+            <a href="assets/soho-network-manuals.pdf">Design plan and manuals <span class="filesize">(PDF, 0.9&nbsp;MB)</span>&nbsp;<span aria-hidden="true">&rarr;</span></a>
+            <a href="assets/soho-network-topology.png">Full-size network diagram&nbsp;<span aria-hidden="true">&rarr;</span></a>
           </p>
         </div>
       </article>
-      <article class="card">
-        <div class="gallery">
-          <img src="assets/palm-press-printed.png" width="363" height="272" loading="lazy" alt="The 3D-printed Palm-Press Blister Pack Extractor on a desk">
-          <img src="assets/palm-press-parts.png" width="356" height="221" loading="lazy" alt="Tinkercad render of the Palm-Press parts laid out separately">
-          <img src="assets/palm-press-assembled.png" width="303" height="218" loading="lazy" alt="Tinkercad render of the assembled Palm-Press">
+
+      <article class="card project">
+        <div class="ticket">
+          <p class="ticket-head">Work order No. 262 <span class="ticket-level">Level 1</span></p>
+          <dl>
+            <dt>Asset</dt><dd>Bambu Lab H2D 3D printer</dd>
+            <dt>Problem</dt><dd>Not connecting to its apps</dd>
+            <dt>Causes</dt><dd>Wi-Fi, login, firewall, firmware</dd>
+            <dt>Action</dt><dd>Advise client, check router</dd>
+            <dt>Result</dt><dd>Moved closer to router. Closed.</dd>
+          </dl>
         </div>
-        <div class="cardbody">
-          <h4>Assistive Hardware Prototype <span class="unit">BSBCRT301</span></h4>
+        <div class="card-body">
+          <p class="unit">ICTSAS305</p>
+          <h4>Help Desk Work Orders</h4>
           <p>
-            A 3D-printed Palm-Press Blister Pack Extractor, designed in Tinkercad to make popping tablets out of blister packs easier. The design was put through usability testing.
+            Level 1 help desk work for a simulated IT provider. I logged and prioritised four work orders, researched the likely causes, applied Level 1 to 3 escalation rules and recorded each resolution.
           </p>
-          <ul class="tags"><li>Tinkercad</li><li>3D printing</li><li>Usability testing</li></ul>
+          <p>
+            I then wrote jargon-free advice and follow-up emails to each client, designed a feedback form, and reviewed six completed forms to recommend service improvements.
+          </p>
+          <ul class="tags"><li>Ticket logging</li><li>Triage and escalation</li><li>Client communication</li><li>Excel</li></ul>
         </div>
       </article>
+
+      <article class="card project">
+<pre class="terminal"><span class="prompt">$</span> sha256sum "Staff Information.docx"
+11d0b662…64887a9f  original
+11d0b662…64887a9f  copy on encrypted USB <span class="ok">match</span>
+c789d48d…29c6a017  after an edit <span class="error">changed</span>
+
+<span class="prompt">$</span> sudo auditctl -w "Staff Information.docx" -p wa -k staff_file_changes
+<span class="prompt">$</span> sudo aureport -k -i
+<span class="ok">staff_file_changes  yes  soffice.bin</span></pre>
+        <div class="card-body">
+          <p class="unit">BSBXCS303</p>
+          <h4>Data Security and Privacy</h4>
+          <p>
+            Put a simulated marketing firm's data-handling policy into practice. I classified 12 data sets into three security levels, set up least-privilege user groups and folder permissions in a Windows 10 virtual machine, encrypted a USB drive with BitLocker and confirmed file integrity with SHA-256 checksums.
+          </p>
+          <p>
+            I also set up file-change auditing with <code>auditd</code> on Linux Mint, and completed a Privacy Impact Assessment and a data protection checklist.
+          </p>
+          <ul class="tags"><li>Windows permissions</li><li>BitLocker</li><li>Linux auditd</li><li>Hashing</li><li>Privacy</li></ul>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/tinkercad-guide.webp" width="800" height="500" loading="lazy" alt="Cover and an illustrated step-by-step page from the Tinkercad user guide">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTSAS305</p>
+          <h4>Client Advice, Training and User Guide</h4>
+          <p>
+            Scoped a 3D-printer rollout for a simulated secondary school with a $1,500 budget and a six-week deadline. I delivered an itemised quote 25% under budget, a requirements confirmation, a five-minute training presentation and an illustrated 10-page Tinkercad user guide for non-technical users.
+          </p>
+          <ul class="tags"><li>Client requirements</li><li>Quoting</li><li>Training</li><li>User documentation</li></ul>
+          <p class="links">
+            <a href="assets/tinkercad-user-guide.pdf">Tinkercad user guide <span class="filesize">(PDF, 2.1&nbsp;MB)</span>&nbsp;<span aria-hidden="true">&rarr;</span></a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/access-database.webp" width="800" height="500" loading="lazy" alt="The Utopia Tours database main switchboard menu and bookings form in Microsoft Access">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTICT311</p>
+          <h4>Tour Booking Database</h4>
+          <p>
+            A Microsoft Access booking system for a simulated tour company replacing a paper card file. It has four related tables, data-entry forms with lookups, a branded switchboard menu, queries that work out unpaid balances, and print and close buttons built with macros.
+          </p>
+          <p>
+            Delivered with a client requirements report, sign-off sheet, known bugs log, feedback form and quick reference card.
+          </p>
+          <ul class="tags"><li>Microsoft Access</li><li>Relational databases</li><li>Queries</li><li>Testing</li></ul>
+          <p class="links">
+            <a href="assets/access-quick-reference-card.pdf">Quick reference card <span class="filesize">(PDF, 0.5&nbsp;MB)</span>&nbsp;<span aria-hidden="true">&rarr;</span></a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media gallery">
+          <img src="assets/palm-press-printed.webp" width="363" height="272" loading="lazy" alt="The 3D-printed Palm-Press Blister Pack Extractor on a desk">
+          <img src="assets/palm-press-parts.webp" width="356" height="221" loading="lazy" alt="Tinkercad render of the Palm-Press parts laid out separately">
+          <img src="assets/palm-press-assembled.webp" width="303" height="218" loading="lazy" alt="Tinkercad render of the assembled Palm-Press">
+        </div>
+        <div class="card-body">
+          <p class="unit">BSBCRT301</p>
+          <h4>Assistive Hardware Prototype</h4>
+          <p>
+            The Palm-Press Blister Pack Extractor: a three-piece, spring-free tool that makes it easier to push tablets out of blister packs for people with reduced grip strength. I researched the problem, modelled it in Tinkercad, 3D-printed it and used usability testing to plan a second version.
+          </p>
+          <ul class="tags"><li>Tinkercad</li><li>3D printing</li><li>Usability testing</li><li>Problem solving</li></ul>
+        </div>
+      </article>
+
     </div>
 
-    <h3 class="subhead">Web &amp; Programming</h3>
+    <h3 class="subhead">Web and programming</h3>
     <div class="cards">
-      <article class="card">
-        <a class="card-media" href="energy-drinks/index.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/energy-drinks.jpg" width="800" height="500" loading="lazy" alt="Screenshot of the Energy Drinks Tier List home page"></a>
-        <div class="cardbody">
-          <h4>Energy Drinks Tier List <span class="unit">ICTWEB431</span></h4>
-          <p>A multi-page ranking site with a colour-coded tier table, featured list, feedback form and sitemap. The shared footer is built as a reusable JavaScript Web Component.</p>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Web Components</li></ul>
-          <p class="links"><a href="energy-drinks/index.html">View live site &rarr;</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <a class="card-media" href="deliciouso/Main.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/deliciouso.jpg" width="800" height="500" loading="lazy" alt="Screenshot of the Deliciouso Coffee home page"></a>
-        <div class="cardbody">
-          <h4>Deliciouso Coffee <span class="unit">ICTWEB431</span></h4>
-          <p>A multi-page café website with home, menu, contact and feedback pages, built around a consistent brand, header and navigation.</p>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Forms</li></ul>
-          <p class="links"><a href="deliciouso/Main.html">View live site &rarr;</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <a class="card-media" href="utopia-travel/index.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/utopia-travel.jpg" width="800" height="500" loading="lazy" alt="Screenshot of the Utopia Travel Agency home page"></a>
-        <div class="cardbody">
-          <h4>Utopia Travel Agency <span class="unit">ICTWEB304</span></h4>
-          <p>A themed space-travel site with fleet, destination and tour pages, built from a Dreamweaver template with image-based navigation, tables and embedded video.</p>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Dreamweaver</li><li>Media</li></ul>
-          <p class="links"><a href="utopia-travel/index.html">View live site &rarr;</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <a class="card-media" href="bendigo-tours/index.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/bendigo-tours.jpg" width="800" height="500" loading="lazy" alt="Screenshot of the Bendigo Tours &amp; Surrounds design mockup"></a>
-        <div class="cardbody">
-          <h4>Bendigo Tours &amp; Surrounds <span class="unit">ICTWEB305</span> <span class="unit unit-alt">Design mockup</span></h4>
-          <p>Branding and page layout for a local tourism business, including a custom logo, header artwork and navigation buttons. Page text is placeholder copy.</p>
-          <ul class="tags"><li>Branding</li><li>Graphic design</li><li>HTML5</li><li>CSS3</li></ul>
-          <p class="links"><a href="bendigo-tours/index.html">View mockup &rarr;</a></p>
-        </div>
-      </article>
-      <article class="card">
-<pre class="terminal"><span class="c-yellow">Enter your choice (0-8):</span> 1
-<span class="c-yellow">Enter first number:</span> 8
-<span class="c-yellow">Enter second number:</span> 3
-<span class="c-green">8.0 plus 3.0 = 11.0</span>
 
-<span class="c-yellow">Enter your choice (0-8):</span> 6
-<span class="c-yellow">Enter a non-negative number:</span> -4
-<span class="c-red">Square root is not defined for negative numbers.</span>
-Please try again...
-<span class="c-yellow">Enter a non-negative number:</span> 16
-<span class="c-green">Square root of 16.0 = 4.0</span></pre>
-        <div class="cardbody">
-          <h4>Python CLI Calculator <span class="unit">ICTPRG302</span></h4>
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/energy-drinks.webp" width="800" height="500" loading="lazy" alt="Screenshot of the Energy Drinks Tier List home page">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTWEB431</p>
+          <h4>Energy Drinks Tier List</h4>
           <p>
-            A command-line calculator (<code>CalcByAnakin.py</code>) with add, subtract, multiply, divide, factorial, square root and power, input validation, error handling and a saved calculation history. Planned with a flowchart and checked against a 19-case test plan, which is automated and runs on every push with GitHub Actions.
+            A six-page ranking site with a colour-coded tier table, featured list, feedback form and sitemap. The shared navigation bar and footer are built once as reusable JavaScript Web Components.
+          </p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Web Components</li></ul>
+          <p class="links"><a href="energy-drinks/">View the site&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/deliciouso.webp" width="800" height="500" loading="lazy" alt="Screenshot of the Deliciouso Coffee home page">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTWEB431</p>
+          <h4>Deliciouso Coffee</h4>
+          <p>
+            A four-page café website with home, menu, contact and feedback pages, built around a consistent brand, header and navigation.
+          </p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Forms</li></ul>
+          <p class="links"><a href="deliciouso/Main.html">View the site&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/utopia-travel.webp" width="800" height="500" loading="lazy" alt="Screenshot of the Utopia Travel Agency home page">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTWEB304</p>
+          <h4>Utopia Travel Agency</h4>
+          <p>
+            A themed space-travel site with fleet, destination and tour pages, built from a Dreamweaver template with image-based navigation, tables and embedded video, and first published over FTP.
+          </p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Dreamweaver</li><li>Media</li></ul>
+          <p class="links"><a href="utopia-travel/">View the site&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="card-media">
+          <img src="assets/thumbs/bendigo-tours.webp" width="800" height="500" loading="lazy" alt="Screenshot of the Bendigo Tours and Surrounds design mockup">
+        </div>
+        <div class="card-body">
+          <p class="unit">ICTWEB305 <span class="unit-note">· design mockup</span></p>
+          <h4>Bendigo Tours &amp; Surrounds</h4>
+          <p>
+            Branding and page layout for a local tourism business, including a custom logo, header artwork and navigation buttons produced in Photoshop. Page text is placeholder copy.
+          </p>
+          <ul class="tags"><li>Branding</li><li>Photoshop</li><li>HTML5</li><li>CSS3</li></ul>
+          <p class="links"><a href="bendigo-tours/">View the mockup&nbsp;<span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </article>
+
+      <article class="card project">
+<pre class="terminal"><span class="prompt">Enter your choice (0-8):</span> 1
+<span class="prompt">Enter first number:</span> 8
+<span class="prompt">Enter second number:</span> 3
+<span class="ok">8.0 plus 3.0 = 11.0</span>
+
+<span class="prompt">Enter your choice (0-8):</span> 6
+<span class="prompt">Enter a non-negative number:</span> -4
+<span class="error">Square root is not defined for negative numbers.</span>
+Please try again...
+<span class="prompt">Enter a non-negative number:</span> 16
+<span class="ok">Square root of 16.0 = 4.0</span></pre>
+        <div class="card-body">
+          <p class="unit">ICTPRG302</p>
+          <h4>Python CLI Calculator</h4>
+          <p>
+            A command-line calculator (<code>CalcByAnakin.py</code>) with seven operations, input validation, error handling and a saved calculation history. Planned with a flowchart and checked against a 19-case test plan, which is automated and runs on every push with GitHub Actions.
           </p>
           <ul class="tags"><li>Python</li><li>Testing</li><li>unittest</li><li>GitHub Actions</li></ul>
           <p class="links">
-            <a href="https://github.com/Aesimotic/calc-by-anakin">View on GitHub &rarr;</a><br>
-            <a href="https://github.com/Aesimotic/calc-by-anakin/blob/main/docs/TEST_PLAN.md">Test plan &rarr;</a>
+            <a href="https://github.com/Aesimotic/calc-by-anakin">View on GitHub&nbsp;<span aria-hidden="true">&rarr;</span></a>
+            <a href="https://github.com/Aesimotic/calc-by-anakin/blob/main/docs/TEST_PLAN.md">Test plan&nbsp;<span aria-hidden="true">&rarr;</span></a>
           </p>
         </div>
       </article>
+
     </div>
   </div>
 </section>
 
-<section class="skills" id="skills">
+<section class="section" id="experience" aria-labelledby="experience-heading">
   <div class="wrap">
-    <h2>Skills</h2>
-    <div class="cards skillgrid">
-      <div class="card"><div class="cardbody">
-        <h3>IT Support &amp; Networking</h3>
-        <ul class="tags"><li>Network design</li><li>Cisco Packet Tracer</li><li>Troubleshooting</li><li>User training</li></ul>
+    <h2 id="experience-heading">Experience and education</h2>
+    <div class="history-grid">
+
+      <div>
+        <h3 class="history-title">Experience</h3>
+        <ul class="entries">
+          <li class="entry">
+            <h4>Audio-Visual Team Volunteer</h4>
+            <p class="entry-meta">Connect Church Bendigo · July 2024 to present</p>
+            <ul class="entry-points">
+              <li>Operate ProPresenter and Lightkey for live visuals and lighting, and direct multi-camera switching and live streaming on Blackmagic ATEM equipment.</li>
+              <li>Train and onboard new volunteers, and troubleshoot problems as they happen during live events.</li>
+              <li>Administered user permissions, team allocations and rosters in Elvanto until July 2026.</li>
+            </ul>
+          </li>
+          <li class="entry">
+            <h4>Shift Manager</h4>
+            <p class="entry-meta">McDonald's, Strathdale and White Hills · October 2024 to June 2026</p>
+            <ul class="entry-points">
+              <li>Led teams of up to 20 crew members per shift through peak periods.</li>
+              <li>Led a formal food safety inspection to a 91% compliance score.</li>
+              <li>Halved morning food safety preparation from 90 to 45 minutes by streamlining checklists.</li>
+            </ul>
+          </li>
+          <li class="entry">
+            <p class="entry-note">
+              Other roles include café and drive-through service at APCO (current) and three years as a sole-trader delivery driver, completing more than 1,000 orders with a five-star average rating. My full résumé is available on request.
+            </p>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="history-title">Education</h3>
+        <ul class="entries">
+          <li class="entry">
+            <h4>ICT30120 Certificate III in Information Technology</h4>
+            <p class="entry-meta">Bendigo TAFE · Completed November 2026</p>
+            <details class="units" open>
+              <summary>All 12 units completed</summary>
+              <ul class="unit-list">
+                <li><span class="unit">BSBCRT301</span> Develop and extend critical and creative thinking skills</li>
+                <li><span class="unit">BSBXCS303</span> Securely manage personally identifiable information and workplace information</li>
+                <li><span class="unit">BSBXTW301</span> Work in a team</li>
+                <li><span class="unit">ICTICT311</span> Customise packaged software applications</li>
+                <li><span class="unit">ICTICT313</span> Identify IP, ethics and privacy policies in ICT environments</li>
+                <li><span class="unit">ICTPRG302</span> Apply introductory programming techniques</li>
+                <li><span class="unit">ICTSAS305</span> Provide ICT advice to clients</li>
+                <li><span class="unit">ICTSAS310</span> Install, configure and secure a small office or home office network</li>
+                <li><span class="unit">ICTWEB304</span> Build simple web pages</li>
+                <li><span class="unit">ICTWEB305</span> Produce digital images for the web</li>
+                <li><span class="unit">ICTWEB306</span> Develop web presence using social media</li>
+                <li><span class="unit">ICTWEB431</span> Create and style simple markup language documents</li>
+              </ul>
+            </details>
+          </li>
+          <li class="entry">
+            <h4>Advanced Diploma of Leadership</h4>
+            <p class="entry-meta">Alphacrucis University College, online · 2021 to 2023</p>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-heading">
+  <div class="wrap">
+    <h2 id="skills-heading">Skills</h2>
+    <p class="section-intro">Each of these is backed by a project or role above.</p>
+    <div class="cards">
+      <div class="card skill-card"><div class="card-body">
+        <h3>IT support and service desk</h3>
+        <ul class="tags"><li>Work-order logging</li><li>Prioritisation</li><li>Level 1 to 3 escalation</li><li>Troubleshooting</li><li>Client communication</li><li>User training</li></ul>
       </div></div>
-      <div class="card"><div class="cardbody">
+      <div class="card skill-card"><div class="card-body">
+        <h3>Networking</h3>
+        <ul class="tags"><li>Cisco Packet Tracer</li><li>Switch port security</li><li>Router and firewall setup</li><li>DHCP and static IP</li><li>WPA2 and WPA3</li><li>Guest Wi-Fi isolation</li></ul>
+      </div></div>
+      <div class="card skill-card"><div class="card-body">
+        <h3>Systems and security</h3>
+        <ul class="tags"><li>Windows 10 and 11</li><li>User groups and permissions</li><li>BitLocker</li><li>Linux Mint</li><li>auditd</li><li>VirtualBox</li><li>MFA</li><li>Privacy Impact Assessments</li></ul>
+      </div></div>
+      <div class="card skill-card"><div class="card-body">
+        <h3>Web and programming</h3>
+        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Web Components</li><li>Python</li><li>Microsoft Access</li><li>SQL</li><li>GitHub Actions</li><li>Cloudflare</li></ul>
+      </div></div>
+      <div class="card skill-card"><div class="card-body">
         <h3>Documentation</h3>
-        <ul class="tags"><li>User manuals</li><li>Admin manuals</li><li>Quick reference cards</li><li>Test plans</li></ul>
+        <ul class="tags"><li>User manuals</li><li>Administrator manuals</li><li>Quick reference cards</li><li>Test plans</li><li>Bug and issue logs</li><li>Client requirements</li></ul>
       </div></div>
-      <div class="card"><div class="cardbody">
-        <h3>Web &amp; Programming</h3>
-        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>Dreamweaver</li><li>CoffeeCup</li></ul>
-      </div></div>
-      <div class="card"><div class="cardbody">
-        <h3>Tools &amp; Other</h3>
-        <ul class="tags"><li>Microsoft Access</li><li>Microsoft Office</li><li>Tinkercad</li><li>3D printing</li></ul>
+      <div class="card skill-card"><div class="card-body">
+        <h3>Media and tools</h3>
+        <ul class="tags"><li>Photoshop</li><li>GIMP</li><li>Canva</li><li>Dreamweaver</li><li>Tinkercad</li><li>3D printing</li><li>ProPresenter</li><li>Blackmagic ATEM</li></ul>
       </div></div>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact">
+<section class="section contact" id="contact" aria-labelledby="contact-heading">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p>I'm looking for IT support and web roles. If you'd like to talk, send me an email or connect with me on LinkedIn.</p>
-    <p><a class="btn" href="mailto:anakin.carroll@aesimotic.cc">anakin.carroll@aesimotic.cc</a></p>
-    <p>
+    <h2 id="contact-heading">Contact</h2>
+    <p>I'm looking for IT support, help desk and web roles. Email is the best way to reach me, and my résumé is available on request.</p>
+    <p class="actions">
+      <a class="btn" href="mailto:anakin.carroll@aesimotic.cc">anakin.carroll@aesimotic.cc</a>
       <a class="btn btn-alt" href="https://www.linkedin.com/in/anakincarroll" rel="noopener me">LinkedIn</a>
       <a class="btn btn-alt" href="https://github.com/Aesimotic" rel="noopener me">GitHub</a>
     </p>
   </div>
 </section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <img src="iximages/logo-white.png" width="67" height="40" alt="Aesimotic CC">
-    <p>&copy; 2026 Anakin Carroll &middot; Bendigo, VIC</p>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img class="footer-logo" src="iximages/logo-white.png" width="67" height="40" alt="Aesimotic CC">
+    <p>&copy; 2026 Anakin Carroll · Bendigo, VIC</p>
     <ul class="footer-links">
       <li><a href="mailto:anakin.carroll@aesimotic.cc">Email</a></li>
       <li><a href="https://www.linkedin.com/in/anakincarroll" rel="noopener">LinkedIn</a></li>
