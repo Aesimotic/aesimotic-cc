@@ -71,10 +71,7 @@ section.tight {
 .about {
 	margin: 0 20px;
   	height: 80vh;
-	background-image: url("images/mirrored.jpg");
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-position: center;
+	background-color: #4A5D4E;
 	display: flex;
 	justify-content: center;
 	align-items: center;
